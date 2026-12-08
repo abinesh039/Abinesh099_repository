@@ -1,0 +1,57 @@
+# Verify Git installation
+git -v
+
+
+# Clone the GitHub repository
+git clone https://github.com/username/deepaskcet.git
+
+
+# Navigate to the repository directory
+cd deepaskcet
+
+
+# Configure the Git username
+git config --global user.name "Deepa"
+
+
+# Configure the Git email
+git config --global user.email "deepapaptc@gmail.com"
+
+
+# Display the global Git configuration
+git config --global --list
+
+
+# Add files to the staging area
+git add .
+
+
+# Commit the files
+git commit -m "initial commit"
+
+
+# Create a new branch and switch to it
+git checkout -b newbranch
+
+
+# Modify a file in the new branch and save it
+
+
+# Add the modified files
+git add .
+
+
+# Commit the changes in the new branch
+git commit -m "updated"
+
+
+# Switch back to the main branch
+git checkout main
+
+
+# Merge the new branch into the main branch
+git merge newbranch
+
+
+# Push the main branch to GitHub
+git push -u origin main
